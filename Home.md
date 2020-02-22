@@ -114,7 +114,7 @@ Pretty version of Rec Tec JSON schema:
     "desc": ""
   },
   {
-    "mode": "wr",
+    "mode": "rw",
     "code": "Temp_unit",
     "name": "Temperature Unit Switching",
     "property": {
