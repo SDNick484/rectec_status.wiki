@@ -11,7 +11,7 @@ Please note that some of the steps below will require a rooted Android device.
 
 ## Extract the Rectec app data from the phone (requires root)
 1. Open a file manager program that has root access (I recommend Root Explorer)
-2. Navigate to /data/com.ym.rectecgrill/shared_prefs/
+2. Navigate to /data/data/com.ym.rectecgrill/shared_prefs/
 3. Open gw_storage.xml and look for: "localKey&quot;:&quot;AAAAAAAAAAAAAAAA&quot;" where the AAA...A value is your key (a hexadecimal number), length should match the number of As.
 4. In the same file look for "uuid&quot;:&quot;####################&quot;" where the ###...# value is your device ID (another, slightly longer hex number), length should match number of # symbols.
 
