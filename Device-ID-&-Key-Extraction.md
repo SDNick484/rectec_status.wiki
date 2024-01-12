@@ -1,4 +1,5 @@
 # Steps to Extract Device ID & Key from Rectec App
+EDIT: As of 1/12/2024, this method no longer works.  Recteq appears to have moved to MQTT or the cloud API for controlling the smoker, I no longer see a local key in any of the app files.  
 
 Please note that some of the steps below will require a rooted Android device.
 
@@ -9,8 +10,7 @@ Please note that some of the steps below will require a rooted Android device.
 4. Once complete, specify your model and name your device.
 5. You can validate this is complete by testing that you can view and control the grill from the app.
 
-## Extract the Rectec app data from the phone (requires root) e files.
-EDIT: As of 1/12/2024, this method no longer works.  Recteq appears to have moved to MQTT or the cloud API for controlling the smoker, I no longer see a local key in any of th
+## Extract the Rectec app data from the phone (requires root) files.
 1. Open a file manager program that has root access (I recommend Root Explorer)
 2. Navigate to /data/data/com.ym.rectecgrill/shared_prefs/
 3. Open gw_storage.xml and look for: "localKey&quot;:&quot;AAAAAAAAAAAAAAAA&quot;" where the AAA...A value is your key (a hexadecimal number), length should match the number of As.
